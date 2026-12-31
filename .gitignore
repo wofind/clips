@@ -1,0 +1,24 @@
+# ==============================================================================
+# Clips GitHub Repository Ignore Rules
+# Currently configured to publish README.md only (all source code, configs,
+# and database files are intentionally excluded from git tracking).
+# ==============================================================================
+
+# Exclude all application source code, database schemas, configs & deployment files
+/config/
+/database/
+/src/
+/public/
+/scripts/
+/index.php
+/.htaccess
+/Dockerfile
+/docker-compose.yml
+
+# OS & Editor temporary files
+.DS_Store
+._*
+*.log
+*.swp
+.idea/
+.vscode/
